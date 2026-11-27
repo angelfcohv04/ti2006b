@@ -18,6 +18,10 @@
 
 # COMMAND ----------
 
+# MAGIC %pip install plotly==7.2.0
+
+# COMMAND ----------
+
 import hashlib
 import json
 
