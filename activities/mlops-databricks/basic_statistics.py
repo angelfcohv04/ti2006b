@@ -14,6 +14,8 @@
 # MAGIC ## 1. Entorno y parámetros
 # MAGIC **Control de versión.** La semilla, la huella de entrada y los conteos se comparan entre la prueba y el Job.
 # MAGIC
+# MAGIC **Cómo verificar la salida.** En la última celda, compara la mediana y el total de filas analizadas del bloque `MLOPS_RESULT` con la salida del Job.
+# MAGIC
 # MAGIC La semilla fija la secuencia aleatoria. Las versiones permiten comparar ejecuciones. El Job ejecuta el mismo notebook y puede omitir el render de las gráficas.
 
 # COMMAND ----------
