@@ -7,6 +7,7 @@ Esta carpeta reúne el informe individual y una copia del código del piloto de 
 ## Evidencia
 
 - [Reporte final de la solución analítica](Evidencia_2_Reporte_Final_FEMSA_A00839859.pdf).
+- [Etapa 3: tratamiento y acondicionamiento](Avance_Reto_Etapa_3_Acondicionamiento_A00839859.pdf), [consulta SQL](etapa2.sql), [cargador y controles](explorar_etapa2.py) y [resultados agregados](evidencia_sql_verificada.txt).
 - [Notebook del piloto de auditoría](FEMSA_Atlas_Auditoria.ipynb). La configuración inicial usa datos de demostración; debe ajustarse al entorno autorizado antes de usar la muestra académica.
 - [SQL de grafo y señales de monto](grafo_iqr_piloto.sql). Usa vistas temporales y requiere haber preparado las vistas de entrada en la misma sesión.
 - [Repositorio de equipo y materiales de arquitectura, preparación y Power BI](https://github.com/pokemon-go-capstone-angel/atlas-reto-financiero). El repositorio del equipo puede requerir autorización de lectura.

@@ -1,0 +1,148 @@
+FEMSA | Exploración y tratamiento de datos
+SQLite 3.53.1
+Libros: AnalisisDeRegistros_Datos.xlsx, Entendimiento_Financiera_Incumplimiento Contable.xlsx
+Los resultados son agregados. Las tablas de detalle viven en memoria durante la ejecución.
+
+IMPORTACIÓN
+Hoja	Filas importadas	Columnas de origen
+Registros	200000	22
+Cat_Cuentas	1707	4
+Cat_TiposDoc	14	3
+Cat_Sociedades	50	4
+Cat_Usuarios	50	8
+Entendimiento	12	3
+
+CONTROLES SQL | movimientos y asientos
+lineas_importadas: 200000
+lineas_preparadas: 200000
+asientos: 84893
+numeros_documento_distintos: 38873
+sociedades_catalogo: 50
+sociedades_observadas: 4
+lineas_sin_cruce_catalogos: 0
+lineas_sin_ambos_campos_unidad: 184496
+lineas_unidad_parcial: 0
+fechas_registro_ausentes_o_invalidas: 0
+fechas_contables_ausentes_o_invalidas: 0
+importes_locales_ausentes_o_invalidos: 0
+importes_mxn_ausentes_o_invalidos: 0
+lineas_con_periodo_contable_discordante: 0
+lineas_capturadas_despues_de_su_mes_contable: 3627
+lineas_capturadas_antes_de_su_fecha_contable: 0
+lineas_capturadas_en_ejercicio_posterior: 2
+lineas_con_sociedad_usuario_distinta: 95034
+lineas_sistema_con_sociedad_usuario_distinta: 95034
+lineas_capturadas_despues_de_fecha_baja: 52
+lineas_con_moneda_distinta_del_catalogo: 0
+lineas_con_signo_incompatible: 0
+lineas_con_clave_incompleta: 0
+fecha_contable_min: 2026-01-02
+fecha_contable_max: 2026-09-30
+fecha_registro_min: 2026-01-02
+fecha_registro_max: 2027-01-04
+asientos_preparados: 84893
+asientos_con_monedas_multiples: 0
+asientos_sin_saldo_local_comparable: 0
+asientos_con_saldo_local_cero: 84893
+asientos_sin_saldo_mxn_comparable: 0
+asientos_con_saldo_mxn_cero: 82349
+asientos_con_diferencia_un_centavo_mxn: 2544
+asientos_con_diferencia_mayor_un_centavo_mxn: 0
+max_diferencia_centavos_mxn: 1
+claves_linea_repetidas: 0
+
+CAPTURAS CON FECHA POSTERIOR AL CORTE DE LA BASE CONTABLE
+lineas
+456
+
+CAPTURAS CON FECHA POSTERIOR A FechaBaja | estatus Baja
+lineas	asientos
+52	26
+
+CÓDIGOS A/M Y ORIGEN DEL TIPO DE DOCUMENTO | confirmar semántica
+tipo_afectacion	origen_tipo	lineas
+A	Automático	164577
+A	Manual	24114
+M	Automático	128
+M	Manual	11181
+
+MONEDAS | conteo de líneas
+moneda	lineas
+MXN	132014
+COP	37689
+GTQ	30297
+
+PERIODOS CONTABLES | conteo de líneas
+ejercicio	periodo	lineas
+2026	1	14637
+2026	2	17079
+2026	3	22805
+2026	4	24983
+2026	5	22600
+2026	6	25081
+2026	7	25831
+2026	8	23608
+2026	9	23376
+
+PERFIL POR COLUMNA | SQL
+Registros
+Campo	Filas	Vacías	Distintas no vacías	Tipos SQLite presentes	Errores de Excel
+txtCia	200000	0	4	text	0
+txtAccNo	200000	0	44	text	0
+txtAccDesc	200000	0	44	text	0
+txtTrans	200000	0	12	text	0
+txtDocNo	200000	0	38873	text	0
+txtBatchNo	200000	0	3	text	0
+txtGLcreate	200000	0	239	text	0
+datGLdate	200000	0	239	text	0
+txtDocType	200000	0	11	text	0
+txt_D/H	200000	0	2	text	0
+txtUserId	200000	0	50	text	0
+txtUserIdpos	200000	0	43	text	0
+txtPeriod	200000	0	9	text	0
+txtYear	200000	0	1	text	0
+txtCurncy	200000	0	3	text	0
+varAmt	200000	0	166678	real,integer	0
+txtTC	200000	0	19	integer,real	0
+valAmt_mxp	200000	0	176738	real,integer	0
+txtUnitNo	200000	184496	2504	text	0
+txtUnit	200000	184496	1	text	0
+txtPosicion	200000	0	934	text	0
+txtTpAfec	200000	0	2	text	0
+
+Cat_Cuentas
+Campo	Filas	Vacías	Distintas no vacías	Tipos SQLite presentes	Errores de Excel
+txtAccNo	1707	0	1707	text	0
+txtAccDesc	1707	0	1662	text	0
+Rubro	1707	0	25	text	0
+Naturaleza	1707	0	5	text	0
+
+Cat_TiposDoc
+Campo	Filas	Vacías	Distintas no vacías	Tipos SQLite presentes	Errores de Excel
+txtDocType	14	0	14	text	0
+Descripcion	14	0	14	text	0
+Origen	14	0	2	text	0
+
+Cat_Sociedades
+Campo	Filas	Vacías	Distintas no vacías	Tipos SQLite presentes	Errores de Excel
+txtCia	50	0	50	text	0
+Sociedad	50	0	50	text	0
+Pais	50	0	10	text	0
+Moneda	50	0	9	text	0
+
+Cat_Usuarios
+Campo	Filas	Vacías	Distintas no vacías	Tipos SQLite presentes	Errores de Excel
+txtUserId	50	0	50	text	0
+Nombre	50	0	45	text	0
+Area	50	0	8	text	0
+txtCia	50	0	4	text	0
+txtUserIdpos	50	0	43	text	0
+Estatus	50	0	2	text	0
+FechaBaja	50	49	1	text	0
+TipoUsuario	50	0	3	text	0
+
+Entendimiento
+Campo	Filas	Vacías	Distintas no vacías	Tipos SQLite presentes	Errores de Excel
+A	12	0	12	text	0
+B	12	4	8	text	1
+C	12	10	1	text	2
